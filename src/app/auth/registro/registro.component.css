@@ -1,0 +1,163 @@
+/* ======== CONTENEDOR PRINCIPAL ======== */
+.crear-cuenta-container {
+  background: linear-gradient(135deg, #1a1a1a, #3b0a00, #0b3438);
+  background-image: url('https://www.transparenttextures.com/patterns/geometry.png');
+  background-size: cover;
+  background-position: center;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ======== OVERLAY SEMITRANSPARENTE ======== */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(255, 87, 34, 0.3), rgba(0, 0, 0, 0.5));
+  z-index: 1;
+}
+
+/* ======== CONTENIDO PRINCIPAL ======== */
+.crear-cuenta-contenido {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  width: 100%;
+  max-width: 1100px;
+  padding: 40px;
+}
+
+/* ======== TÍTULO ======== */
+.titulo-principal {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 60px;
+  text-align: center;
+  animation: fadeInDown 1s ease-in-out;
+}
+
+/* ======== GRID PRINCIPAL ======== */
+.crear-cuenta-grid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* ======== LADO IZQUIERDO ======== */
+.info-izquierda {
+  flex: 1;
+  text-align: right;
+  font-size: 3.8rem; /* 🔹 Aumentado (antes estaba en 2.5rem) */
+  font-weight: 800;
+  line-height: 1.2;
+  color: #fff;
+  animation: fadeInLeft 1s ease-in-out;
+  letter-spacing: 1px;
+}
+
+
+/* ======== LÍNEA DIVISORIA ======== */
+.linea-divisoria {
+  width: 2px;
+  height: 180px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+/* ======== FORMULARIO ======== */
+.formulario-derecha {
+  flex: 1;
+  text-align: left;
+  animation: fadeInRight 1s ease-in-out;
+}
+
+.formulario-cuenta {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 30px 40px;
+  width: 100%;
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+.formulario-cuenta label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.formulario-cuenta input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 5px;
+  border: none;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  outline: none;
+  background: #fff;
+  color: #333;
+}
+
+.formulario-cuenta button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background-color: #1a1a1a;
+  color: white;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.formulario-cuenta button:hover {
+  background-color: #ff2b00;
+}
+
+/* ======== ANIMACIONES ======== */
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ======== RESPONSIVO ======== */
+@media (max-width: 900px) {
+  .crear-cuenta-grid {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .info-izquierda {
+    text-align: center;
+    font-size: 2rem;
+  }
+
+  .linea-divisoria {
+    display: none;
+  }
+
+  .formulario-cuenta {
+    max-width: 400px;
+  }
+}
